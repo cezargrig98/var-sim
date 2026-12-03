@@ -1,0 +1,7 @@
+name: coalsim-intervals
+channels:
+  - conda-forge
+  - bioconda
+  - nodefaults
+dependencies:
+  - bedtools
