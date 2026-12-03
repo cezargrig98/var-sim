@@ -1,0 +1,12 @@
+name: coalsim-sim
+channels:
+  - conda-forge
+  - bioconda
+  - nodefaults
+dependencies:
+  - python=3.11
+  - stdpopsim=0.3
+  - msprime
+  - tskit
+  - numpy
+  - pandas

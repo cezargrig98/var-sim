@@ -1,0 +1,9 @@
+name: coalsim-genotype
+channels:
+  - conda-forge
+  - bioconda
+  - nodefaults
+dependencies:
+  - bcftools
+  - htslib
+  - plink2
