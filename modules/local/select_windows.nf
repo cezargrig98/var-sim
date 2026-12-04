@@ -27,6 +27,6 @@ process SELECT_WINDOWS {
 
     stub:
     """
-    touch windows.tsv
+    printf 'chrom\\tstart\\tend\\tcoding_bases\\tcoding_fraction\\n1\\t1000000\\t2000000\\t100000\\t0.1\\n2\\t178000000\\t179000000\\t100000\\t0.1\\n' > windows.tsv
     """
 }

@@ -3,3 +3,6 @@ results/
 .nextflow*
 data/
 results_full/
+results_one
+report_one
+script_test

@@ -1,0 +1,9 @@
+nohup: ignoring input
+Traceback (most recent call last):
+  File "<string>", line 4, in <module>
+  File "/home/biologia/cezar/.conda/envs/coalsim-sim/lib/python3.11/site-packages/tskit/trees.py", line 3445, in load
+    return TreeSequence.load(
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/biologia/cezar/.conda/envs/coalsim-sim/lib/python3.11/site-packages/tskit/trees.py", line 4275, in load
+    ts.load(
+EOFError: End of file
